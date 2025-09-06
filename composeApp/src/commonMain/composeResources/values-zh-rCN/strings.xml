@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="app_name">Local Time App</string>
+    <string name="select_location_prompt">Location not selected, please click the button</string>
+    <string name="show_date_time_button">显示当前时00间</string>
+    <string name="simulated_suffix">(simulated)</string>
+    <string name="local_time_prefix"> Local time本地时间: </string>
+    <string name="tab_chats">聊天</string>
+    <string name="tab_contacts">通讯录</string>
+    <string name="tab_discover">发现</string>
+    <string name="tab_me">我</string>
+</resources>
